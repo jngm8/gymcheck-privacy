@@ -16,7 +16,7 @@ a { overflow-wrap: anywhere; }
 </head>
 <body>
 <h1>GymCheck — Privacy Policy</h1>
-<p><strong>Last updated: 29 December 2026</strong></p>
+<p><strong>Last updated: 30 December 2026</strong></p>
 <p>GymCheck is a small app for groups of friends who agree to go to the gym on set days and hold each other to it. This policy explains exactly what the app stores, who else can see it, and how to get rid of it. It describes what the app actually does — not what a template says it might do.</p>
 <p>If anything here is unclear, write to <strong><a href="mailto:gymcheck.support@gmail.com">gymcheck.support@gmail.com</a></strong>.</p>
 <h2>Who is responsible</h2>
@@ -24,27 +24,32 @@ a { overflow-wrap: anywhere; }
 <h2>What we collect, and why</h2>
 <p><strong>Your identity, from Google or Apple.</strong> GymCheck has no passwords. You sign in with Google or with Apple, and we receive your email address and a unique account identifier from them. We never see your Google or Apple password. If you use Apple's <em>Hide My Email</em>, we only ever see the relay address Apple gives us.</p>
 <p><strong>A username you choose.</strong> Shown to the other people in your groups on the leaderboard and the photo wall. It does not have to be your real name.</p>
+<p><strong>A profile photo, if you add one.</strong> Optional. Without one, the app shows an animal instead. Unlike check-in photos it is kept until you change it, remove it or delete your account. The app removes the location and other details stored inside the picture before uploading it.</p>
 <p><strong>Your gym days.</strong> The days of the week you commit to, any change you make to them, and any week you pause.</p>
-<p><strong>Your check-ins and their photos.</strong> When you check in, the app uploads the photo you take and records the date. <strong>Photos are deleted permanently every night</strong> — they exist for less than a day. What survives is the fact that you checked in on that date and whether it was approved.</p>
-<p><strong>Reactions and reports.</strong> Which photos you reacted to, which you reported and why, and which members you blocked.</p>
+<p><strong>Your check-ins and their photos.</strong> When you check in, the app uploads the photo you take and records the date. <strong>Check-in photos are deleted permanently when the week ends</strong>, on Sunday. If you replace a photo, the old one is deleted right away. What survives is the fact that you checked in on that date and whether it was approved.</p>
+<p><strong>Reactions, comments and reports.</strong> Which photos you reacted to, the comments you write and like, which photos and comments you reported and why, and which members you blocked.</p>
 <p><strong>Group data.</strong> The groups you belong to, who else is in them, who leads them, and — if your group has left one — your history in a group you were removed from, kept so the leader can bring you back with your record intact.</p>
-<p><strong>Points and coins.</strong> The in-app scoring (Jordan and Jordi points) and the coin totals used for your group's monthly settlement. GymCheck does not process real payments and does not collect card or bank details.</p>
+<p><strong>A notification address for your phone.</strong> If you allow notifications, we store the token Apple gives your phone so we can tell you when someone in your group posts a photo. It is deleted when you sign out or delete your account.</p>
+<p><strong>Points and bills.</strong> The in-app scoring (Jordan and Jordi points) and "La Vaca": the bills each member owes the group for missed gym days, the amount in Colombian pesos the group's owner gave each bill, and how they were shared out. The amounts are imaginary: GymCheck does not charge, hold or pay money and does not collect card or bank details.</p>
 <p>We do not collect your location, your contacts, your health or fitness data from Apple Health, or any advertising identifier. There is no analytics SDK and no advertising in the app.</p>
 <h2>Who else sees your data</h2>
-<p><strong>The people in your groups.</strong> Your username, your check-in history, your points, and — for the day it exists — your photo. That is the point of the app.</p>
+<p><strong>The people in your groups.</strong> Your username, your profile photo, your check-in history, your points and bills, and — until the week ends — your check-in photos and the comments under them. That is the point of the app.</p>
+<p>Photos are stored at long, hard-to-guess web addresses. Anyone who has the exact address can open the photo while it exists.</p>
 <p><strong>Supabase</strong>, our hosting provider, stores the database and the photos on our behalf.</p>
 <p><strong>Google Cloud Vision.</strong> If nobody in your group reacts to your photo before the nightly sweep, the photo is sent to Google's Vision API, which tells us what it sees so we can decide whether it looks like a gym. The app asks for your permission before your first post, and nothing is uploaded if you say no. Google does not receive your name or your email. It does receive the photo's web address, which contains the random identifiers of your account and your group.</p>
 <p><strong>Google and Apple</strong>, when you sign in, as the providers of that sign-in.</p>
+<p><strong>Apple, to deliver notifications.</strong> Each one contains the group's name and the username of whoever posted, never the photo.</p>
 <p>We do not sell your data, we do not share it with advertisers, and we do not use it to train anything.</p>
 <h2>How long we keep it</h2>
 <ul>
-<li><strong>Photos: less than 24 hours.</strong> A nightly job deletes every photo from that day, permanently.</li>
+<li><strong>Check-in photos and their comments: until the week ends.</strong> Every Sunday night (UTC) a job deletes that week's photos and comments, permanently. A photo still waiting for its vote goes the next night. Photos posted from earlier test versions of the app are deleted the same night.</li>
+<li><strong>Your profile photo:</strong> until you change it, remove it or delete your account.</li>
 <li><strong>Check-in records, points, gym days, reactions and reports:</strong> for as long as your account exists.</li>
 <li><strong>Your history in a group you were removed from:</strong> kept so that the leader can re-admit you with your record intact. It is no longer visible to that group in the app while you are out.</li>
-<li><strong>Reports you file:</strong> kept so we can look into them.</li>
+<li><strong>Reports you file:</strong> kept so we can look into them. A report about a comment keeps a copy of that comment.</li>
 </ul>
 <h2>Deleting your account</h2>
-<p>Open <strong>My account → Delete account</strong>. It is permanent and immediate: your profile, your check-ins, your gym days, your reactions and your group memberships are erased. If you lead a group, it passes to the member who joined earliest so your friends keep their history; if you were its only member, the group is deleted with you.</p>
+<p>Open <strong>My account → Delete account</strong>. It is permanent and immediate: your profile and its photo, your check-ins, your gym days, your reactions, your comments and your group memberships are erased. If you lead a group, it passes to the member who joined earliest so your friends keep their history; if you were its only member, the group is deleted with you.</p>
 <p>Past settlement records that belong to your group as a whole are kept, but once your account is gone the identifiers in them refer to nobody.</p>
 <h2>Your rights</h2>
 <p>Write to <strong><a href="mailto:gymcheck.support@gmail.com">gymcheck.support@gmail.com</a></strong> to ask what we hold about you, to correct it, or to have it deleted. Deletion is also available in the app at any time, without asking anyone.</p>
